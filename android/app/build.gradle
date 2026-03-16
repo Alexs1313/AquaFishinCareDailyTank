@@ -79,7 +79,7 @@ android {
 
     namespace "com.aquafishincaredailytank"
     defaultConfig {
-        applicationId "com.aquafishincaredailytank"
+        applicationId "com.fishingdailyaqua"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
